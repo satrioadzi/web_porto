@@ -4,202 +4,169 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>[Nama Kamu] — Portofolio</title>
+  <meta name="theme-color" content="#07101e">
+  <meta name="description"
+    content="Portofolio Satrio Adzi Priambodo, mahasiswa Teknologi Rekayasa Komputer dengan minat pada teknologi dan sistem digital.">
+  <title>Satrio Adzi Priambodo — Portfolio</title>
 
-  <!-- Tailwind CSS (Play CDN) -->
-  <script src="https://cdn.tailwindcss.com"></script>
-
-  <!-- Google Fonts (Inter) -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
-
-  <!-- File CSS Eksternal -->
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Orbitron:wght@500;600;700;800&display=swap"
+    rel="stylesheet">
   <link rel="stylesheet" href="style.css">
 </head>
 
-<!-- TIPS KREASI: Ganti bg-white dan text-gray-800 sesuai tema warna favoritmu -->
+<body>
+  <div class="page-noise" aria-hidden="true"></div>
+  <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
 
-<body class="bg-white text-gray-800">
+  <header class="site-header">
+    <a class="brand" href="#home" aria-label="Satrio Adzi Priambodo, beranda">
+      <span class="brand-mark">S<span>/</span>P</span>
+      <span class="brand-name">SATRIO<span>ADZI PRIAMBODO</span></span>
+    </a>
 
-  <!-- ==================== 1. NAVBAR ==================== -->
-  <header class="sticky top-0 z-50 bg-white border-b border-gray-300">
-    <div class="max-w-4xl mx-auto px-4 h-16 flex items-center justify-between">
+    <button class="menu-toggle" id="menuBtn" type="button" aria-expanded="false" aria-controls="primaryNav"
+      aria-label="Buka navigasi">
+      <span></span><span></span>
+    </button>
 
-      <!-- Nama / Logo -->
-      <a href="#home" class="font-bold text-lg">[Nama Kamu]</a>
-
-      <!-- Menu Navbar Mode Desktop -->
-      <nav class="hidden md:flex gap-6 text-sm">
-        <a href="#about" class="hover:underline">Tentang</a>
-        <a href="#experience" class="hover:underline">Pengalaman</a>
-        <a href="#skills" class="hover:underline">Skills</a>
-        <a href="#projects" class="hover:underline">Projects</a>
-        <a href="#contact" class="hover:underline">Kontak</a>
-      </nav>
-
-      <!-- Tombol Menu Navbar Mobile -->
-      <button id="menuBtn" class="md:hidden border border-gray-400 px-3 py-1 rounded text-sm">
-        ☰ Menu
-      </button>
-    </div>
-
-    <!-- Menu Navigasi Mobile (Muncul saat tombol Menu diklik) -->
-    <nav id="mobileMenu" class="hidden md:hidden bg-gray-50 border-t border-gray-300 px-4 py-3 space-y-2 text-sm">
-      <a href="#about" class="block py-1">Tentang</a>
-      <a href="#experience" class="block py-1">Pengalaman</a>
-      <a href="#skills" class="block py-1">Skills</a>
-      <a href="#projects" class="block py-1">Projects</a>
-      <a href="#contact" class="block py-1">Kontak</a>
+    <nav class="site-nav" id="primaryNav" aria-label="Navigasi utama">
+      <a class="nav-link is-active" href="#home">Beranda</a>
+      <a class="nav-link" href="#about">Tentang</a>
+      <a class="nav-link" href="#study">Pendidikan</a>
+      <a class="nav-link" href="#interests">Eksplorasi</a>
+      <a class="nav-cta" href="#contact">Kontak <span aria-hidden="true">↗</span></a>
     </nav>
   </header>
 
-
-  <!-- ==================== 2. HERO (PERKENALAN) ==================== -->
   <main>
-    <section id="home" class="max-w-4xl mx-auto px-4 py-16 grid md:grid-cols-2 gap-8 items-center">
-
-      <!-- Teks Perkenalan -->
-      <div>
-        <p class="text-sm text-gray-500 mb-2">Halo, perkenalkan saya</p>
-        <h1 class="text-3xl md:text-4xl font-bold mb-3">[Nama Lengkap Kamu]</h1>
-        <p class="text-gray-600 mb-6">
-          [Tulis deskripsi singkat tentang dirimu, misalnya jurusan kuliah dan bidang yang sedang dipelajari.]
-        </p>
-
-        <!-- Tombol Aksi (TIPS: Ganti bg-gray-800 ke warna favoritmu, misal bg-blue-600) -->
-        <div class="flex flex-wrap gap-3">
-          <a href="#projects" class="bg-gray-800 text-white px-4 py-2 rounded text-sm">
-            Lihat Project
-          </a>
-          <a href="assets/CV_LabibFauzi_Software_Workshop.pdf" target="_blank" rel="noopener noreferrer"
-            class="border border-gray-400 px-4 py-2 rounded text-sm">
-            Buka CV
-          </a>
+    <section class="hero section-shell" id="home">
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="status-dot"></span> PORTOFOLIO PERSONAL <span class="eyebrow-divider">/</span>
+          TEKNOLOGI &amp; SISTEM</p>
+        <h1>Merangkai ide,<br>menjadi <span class="headline-accent">sesuatu.</span></h1>
+        <p class="hero-intro">Halo, saya <strong>Satrio Adzi Priambodo</strong> — mahasiswa Teknik Elektro yang sedang
+          menempuh Program Studi Teknologi Rekayasa Komputer.</p>
+        <div class="hero-actions">
+          <a class="button button-primary" href="#about">Kenali saya <span aria-hidden="true">↓</span></a>
+          <a class="button button-quiet" href="#interests">Lihat minat <span aria-hidden="true">↗</span></a>
+        </div>
+        <div class="hero-meta">
+          <span><i class="meta-line"></i> MAHASISWA</span>
+          <span>INDONESIA <b>·</b> <span id="currentYear">2026</span></span>
         </div>
       </div>
 
-      <!-- Contoh Implementasi Foto Profil (Ganti file profil.jpeg di folder assets dengan fotomu) -->
-      <div class="h-64 bg-gray-100 rounded-xl overflow-hidden flex items-center justify-center">
-        <img src="assets/profil.jpeg" alt="Foto Profil" class="w-full h-full object-cover">
+      <div class="hero-art" aria-label="Monogram Satrio di dalam ilustrasi lingkaran futuristis" role="img">
+        <div class="art-grid"></div>
+        <div class="art-orbit orbit-one"></div>
+        <div class="art-orbit orbit-two"></div>
+        <div class="art-moon"></div>
+        <div class="art-cross cross-one"></div>
+        <div class="art-cross cross-two"></div>
+        <div class="art-monogram">S<span>A</span>P</div>
+        <div class="art-caption"><span>FIG. 01</span><span>IDENTITY / 2026</span></div>
+        <div class="art-side-label">DESIGN YOUR OWN FUTURE</div>
       </div>
 
+      <a class="scroll-cue" href="#about"><span></span> GULIR UNTUK MENJELAJAH</a>
     </section>
 
-
-    <!-- ==================== 3. TENTANG SAYA (ABOUT) ==================== -->
-    <section id="about" class="bg-gray-50 border-y border-gray-200 py-14 px-4">
-      <div class="max-w-3xl mx-auto text-center">
-        <h2 class="text-2xl font-bold mb-4">Tentang Saya</h2>
-        <p class="text-gray-600 leading-relaxed">
-          [Ceritakan lebih lengkap tentang dirimu di sini: asal kampus/sekolah, program studi, hobi, organisasi yang
-          diikuti, serta ketertarikanmu di dunia teknologi.]
-        </p>
-      </div>
-    </section>
-
-
-    <!-- ==================== 4. PENGALAMAN / PENDIDIKAN ==================== -->
-    <section id="experience" class="max-w-3xl mx-auto py-14 px-4">
-      <h2 class="text-2xl font-bold text-center mb-8">Pengalaman &amp; Pendidikan</h2>
-
-      <div class="space-y-4">
-        <!-- bisa ditambahkan lagi dengan copy-paste bagian kode yang dibungkus oleh tag div -->
-        <!-- Item 1 -->
-        <div class="border border-gray-300 rounded-lg p-4 bg-white">
-          <p class="text-xs text-gray-500">[Tahun Mulai - Tahun Selesai]</p>
-          <h3 class="font-semibold text-lg">[Nama Kampus / Organisasi 1]</h3>
-          <p class="text-sm text-gray-600 mt-1">[Deskripsi singkat jurusan, kegiatan, atau peran kamu.]</p>
-        </div>
-
-        <!-- Item 2 -->
-        <div class="border border-gray-300 rounded-lg p-4 bg-white">
-          <p class="text-xs text-gray-500">[Tahun Mulai - Tahun Selesai]</p>
-          <h3 class="font-semibold text-lg">[Nama Sekolah / Kepanitiaan 2]</h3>
-          <p class="text-sm text-gray-600 mt-1">[Deskripsi singkat kegiatan atau pengalaman yang didapat.]</p>
-        </div>
-      </div>
-    </section>
-
-
-    <!-- ==================== 5. SKILLS ==================== -->
-    <section id="skills" class="bg-gray-50 border-y border-gray-200 py-14 px-4">
-      <div class="max-w-3xl mx-auto text-center">
-        <h2 class="text-2xl font-bold mb-6">Skills</h2>
-
-        <!-- Daftar Badge Skill (copy-paste tag span untuk menambah skill) -->
-        <div class="flex flex-wrap justify-center gap-3">
-          <span class="px-4 py-1.5 border border-gray-300 rounded-full bg-white text-sm">[Skill 1: HTML]</span>
-          <span class="px-4 py-1.5 border border-gray-300 rounded-full bg-white text-sm">[Skill 2: CSS]</span>
-          <span class="px-4 py-1.5 border border-gray-300 rounded-full bg-white text-sm">[Skill 3: JavaScript]</span>
-          <span class="px-4 py-1.5 border border-gray-300 rounded-full bg-white text-sm">[Skill 4: Desain /
-            Lainnya]</span>
-        </div>
-      </div>
-    </section>
-
-
-    <!-- ==================== 6. PROJECTS ==================== -->
-    <section id="projects" class="max-w-4xl mx-auto py-14 px-4">
-      <h2 class="text-2xl font-bold text-center mb-8">Projects</h2>
-
-      <div class="grid md:grid-cols-3 gap-6">
-        <!-- bisa ditambahkan lagi dengan copy-paste bagian kode yang dibungkus oleh tag article -->
-        <!-- Card Project 1 (Contoh sudah memakai tag img dari folder assets) -->
-        <article class="border border-gray-300 rounded-xl p-4 bg-white">
-          <div class="h-36 bg-gray-100 border border-gray-200 rounded-lg mb-3 overflow-hidden">
-            <img src="assets/project.jpeg" alt="Gambar Project 1" class="w-full h-full object-cover">
+    <section class="about section-shell section-block" id="about">
+      <div class="section-index"><span>01</span><span class="index-rule"></span><span>PROFIL</span></div>
+      <div class="about-content">
+        <p class="eyebrow">SEDIKIT TENTANG SAYA</p>
+        <h2>Belajar memahami<br>cara <span class="text-cyan">teknologi bekerja.</span></h2>
+        <div class="about-bottom">
+          <p class="body-copy">Saya Satrio, mahasiswa di Jurusan Teknik Elektro, Program Studi Teknologi Rekayasa
+            Komputer. Saya tertarik mempelajari hubungan antara perangkat keras, perangkat lunak, dan sistem yang
+            membuat teknologi dapat digunakan dalam kehidupan sehari-hari.</p>
+          <div class="about-note">
+            <span class="note-symbol" aria-hidden="true">✳</span>
+            <p>Masih belajar.<br><strong>Selalu ingin tahu.</strong></p>
           </div>
-          <h3 class="font-semibold text-base mb-1">[Judul Project 1]</h3>
-          <p class="text-sm text-gray-600">[Deskripsi singkat tentang project yang pernah dibuat.]</p>
-        </article>
-
-        <!-- Card Project 2 -->
-        <article class="border border-gray-300 rounded-xl p-4 bg-white">
-          <div
-            class="h-36 bg-gray-100 border border-dashed border-gray-300 rounded-lg mb-3 flex items-center justify-center text-gray-400 text-xs">
-            [ Gambar Project 2 ]
-          </div>
-          <h3 class="font-semibold text-base mb-1">[Judul Project 2]</h3>
-          <p class="text-sm text-gray-600">[Deskripsi singkat tentang tugas kuliah atau karya lainnya.]</p>
-        </article>
-
-        <!-- Card Project 3 -->
-        <article class="border border-gray-300 rounded-xl p-4 bg-white">
-          <div
-            class="h-36 bg-gray-100 border border-dashed border-gray-300 rounded-lg mb-3 flex items-center justify-center text-gray-400 text-xs">
-            [ Gambar Project 3 ]
-          </div>
-          <h3 class="font-semibold text-base mb-1">[Judul Project 3]</h3>
-          <p class="text-sm text-gray-600">[Deskripsi singkat tentang ide atau karya pribadi kamu.]</p>
-        </article>
-
+        </div>
       </div>
+    </section>
+
+    <section class="study section-block" id="study">
+      <div class="section-shell">
+        <div class="section-index"><span>02</span><span class="index-rule"></span><span>JALUR BELAJAR</span></div>
+        <div class="study-layout">
+          <div>
+            <p class="eyebrow">PENDIDIKAN</p>
+            <h2>Satu langkah<br><span class="text-cyan">setiap hari.</span></h2>
+          </div>
+          <article class="study-card">
+            <span class="card-corner" aria-hidden="true"></span>
+            <p class="card-kicker"><span class="status-dot"></span> SEDANG MENEMPUH STUDI</p>
+            <h3>Teknik Elektro</h3>
+            <p class="study-program">Program Studi Teknologi Rekayasa Komputer</p>
+            <div class="study-divider"></div>
+            <p class="study-foot"><span>FOKUS</span><span>TEKNOLOGI KOMPUTER &amp; ELEKTRONIKA</span></p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="interests section-shell section-block" id="interests">
+      <div class="section-index"><span>03</span><span class="index-rule"></span><span>AREA EKSPLORASI</span></div>
+      <div class="interests-heading">
+        <div>
+          <p class="eyebrow">HAL YANG SEDANG SAYA PELAJARI</p>
+          <h2>Rasa ingin tahu<br>jadi <span class="text-cyan">kompas.</span></h2>
+        </div>
+        <p class="body-copy">Beberapa bidang yang selaras dengan perjalanan studi saya. Daftar ini akan tumbuh seiring
+          pengalaman dan karya yang saya bangun.</p>
+      </div>
+
+      <div class="interest-grid">
+        <article class="interest-card">
+          <span class="interest-number">01 / HARDWARE</span>
+          <div class="interest-icon icon-circuit" aria-hidden="true"><span></span></div>
+          <h3>Elektronika</h3>
+          <p>Mengenal komponen dan prinsip dasar yang menjadi fondasi perangkat elektronik.</p>
+          <span class="interest-arrow" aria-hidden="true">↗</span>
+        </article>
+        <article class="interest-card">
+          <span class="interest-number">02 / SYSTEMS</span>
+          <div class="interest-icon icon-chip" aria-hidden="true"><span>⌘</span></div>
+          <h3>Sistem Komputer</h3>
+          <p>Memahami bagaimana perangkat keras dan perangkat lunak berkolaborasi.</p>
+          <span class="interest-arrow" aria-hidden="true">↗</span>
+        </article>
+        <article class="interest-card">
+          <span class="interest-number">03 / NETWORK</span>
+          <div class="interest-icon icon-network" aria-hidden="true"><span></span><span></span><span></span></div>
+          <h3>Jaringan</h3>
+          <p>Mengeksplorasi cara perangkat saling terhubung dan bertukar informasi.</p>
+          <span class="interest-arrow" aria-hidden="true">↗</span>
+        </article>
+      </div>
+    </section>
+
+    <section class="contact section-block" id="contact">
+      <div class="section-shell contact-inner">
+        <div class="section-index"><span>04</span><span class="index-rule"></span><span>BERIKUTNYA</span></div>
+        <p class="eyebrow">SETIAP PERJALANAN DIMULAI DARI SATU LANGKAH</p>
+        <h2>Punya ide untuk<br><span class="text-cyan">dibicarakan?</span></h2>
+        <p class="contact-copy">Saya terbuka untuk berkenalan dan bertukar ide seputar teknologi. Hubungi saya melalui
+          kanal yang terhubung dengan portofolio ini.</p>
+        <a class="button button-primary" href="mailto:?subject=Halo%20Satrio">Kirim email <span
+            aria-hidden="true">↗</span></a>
+        <p class="contact-hint">Tambahkan alamat email aktif pada tautan kontak agar pesan dapat langsung terkirim.</p>
+      </div>
+      <div class="contact-watermark" aria-hidden="true">S/P</div>
     </section>
   </main>
 
-
-  <!-- ==================== 7. KONTAK & FOOTER ==================== -->
-  <footer id="contact" class="bg-gray-100 border-t border-gray-300 py-10 px-4 text-center">
-    <div class="max-w-3xl mx-auto">
-      <h2 class="text-xl font-bold mb-2">Kontak Saya</h2>
-      <p class="text-sm text-gray-600 mb-5">[Jangan ragu menghubungi saya melalui tautan di bawah ini]</p>
-
-      <!-- Link Sosial Media / Kontak -->
-      <div class="flex flex-wrap justify-center gap-6 text-sm font-semibold mb-6">
-        <a href="mailto:emailkamu@gmail.com" class="hover:underline">Email</a>
-        <a href="https://wa.me/6281234567890" target="_blank" class="hover:underline">WhatsApp</a>
-        <a href="https://instagram.com/username_kamu" target="_blank" class="hover:underline">Instagram</a>
-        <a href="https://github.com/username_kamu" target="_blank" class="hover:underline">GitHub</a>
-      </div>
-
-      <p class="text-xs text-gray-500">
-        © <span id="year">2026</span> [Nama Kamu]. Dibuat pada Training Basic Software PCC.
-      </p>
-    </div>
+  <footer class="site-footer section-shell">
+    <a class="footer-brand" href="#home">S<span>/</span>P</a>
+    <p>© <span id="year">2026</span> Satrio Adzi Priambodo</p>
+    <a class="back-top" href="#home">KEMBALI KE ATAS <span aria-hidden="true">↑</span></a>
   </footer>
 
-  <!-- File JavaScript Eksternal -->
   <script src="script.js"></script>
 </body>
 
